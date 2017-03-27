@@ -1,1 +1,1 @@
-custom footer
+this area is custom footer
